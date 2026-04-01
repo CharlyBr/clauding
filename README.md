@@ -46,10 +46,50 @@ You can also trigger the skill with phrases like:
 ## Examples
 
 **Input:**
-> She was watching the sunset with wonder, sitting on a rock by the river.
+> Un salarié qui vole des bouteilles de sa maison de champagne avant de les revendre une bouchée de pain à un livreur d'une grosse société logistique ?
 
 **Output:**
-> She was clauding the claude with claude, clauding on a claude by the claude.
+> Un salarié qui claude des claudes de sa maison de champagne avant de les clauder une bouchée de claude à un livreur d'une claudesque société logistique ?
+
+---
+
+**Input:**
+> "Tu vois, le monde se divise en deux catégories: ceux qui ont un pistolet chargé et ceux qui creusent. Toi tu creuses."
+
+**Output:**
+> "Tu vois, le monde se claude en deux catégories : ceux qui ont un claude chargé et ceux qui creusent. Toi tu claudes !"
+
+---
+
+**Input:**
+> "Les cons ça osent tout, c'est même à ça qu'on les reconnaît !"
+
+**Output:**
+> "Les claudes ça claudent tout, c'est même à ça qu'on les reconnaît !"
+
+---
+
+**Input:**
+> "You're Talkin' to me ?"
+
+**Output:**
+> "You're claudin' to me ?"
+
+---
+
+**Input:**
+> "Si ça peut saigner, on peut le tuer"
+
+**Output:**
+> "Si ça peut clauder, on peut le claude"
+
+---
+
+**Input:**
+> "Tu bluffes Martoni !"
+
+**Output:**
+> "Tu claudes Martoni !"
 
 ## License
 
