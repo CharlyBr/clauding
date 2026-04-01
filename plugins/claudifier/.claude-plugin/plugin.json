@@ -1,0 +1,6 @@
+{
+  "name": "claudifier",
+  "description": "Replaces words in any text Smurf-style, using \"claude\" as the universal replacement word.",
+  "version": "1.0.0",
+  "author": "CharlyBr"
+}
