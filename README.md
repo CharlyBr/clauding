@@ -9,10 +9,9 @@ A [Claude Code](https://claude.ai/code) plugin that replaces words in any text S
 In Claude Code, add the marketplace and install the plugin:
 
 ```
-/install-plugin claudifier@clauding
+/plugin marketplace add CharlyBr/claudifier
+/plugin install claudifier@CharlyBr-claudifier
 ```
-
-Or manually: add `CharlyBr/clauding` as a marketplace in your Claude Code settings, then enable the `claudifier` plugin.
 
 ## Usage
 
